@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**alora-devcode/alora-devcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🎮 Player Has Entered the Repo
 
-Here are some ideas to get you started:
+**Press ⭐ to continue**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 🕹️ Stats
+
+```text
+HP        ██████░░░░  needs chai
+MANA      ████████░░  googling power
+LUCK      ██████████  it compiled!
+PATIENCE  ██░░░░░░░░  build failed again
+```
+
+### 🎒 Inventory
+
+🦆 Rubber duck · ☕ Infinite mug · 📋 Ctrl+C · 📌 Ctrl+V
+
+### 👾 Boss Fights
+
+| Boss | Status |
+|---|---|
+| Merge Conflict | 😵 survived, barely |
+| Missing Semicolon | 🏆 defeated |
+| Production Bug on Friday | 🏃 ran away |
+| Writing Documentation | 🔒 locked |
+
+---
+
+<div align="center">
+
+### 🐍 Snake is eating my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake.svg">
+</picture>
+
+**GAME NOT OVER. Still debugging...** 🐛
+
+</div>
