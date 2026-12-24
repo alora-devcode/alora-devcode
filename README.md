@@ -1,6 +1,5 @@
 <div align="center">
  
-<img src="girl-coder.png" width="300" alt="Girl coder working at her desk"/>
  
 # Hi, I'm Alora 🤍
  
